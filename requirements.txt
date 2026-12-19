@@ -10,3 +10,4 @@ requests
 2. Install the libraries: `pip install -r requirements.txt`
 3. Run the animation: `python SKZ_jiniret_animated.py`
 4. Run the proximity alert: `python proximity_alert.py`
+
