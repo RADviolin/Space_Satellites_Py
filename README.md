@@ -40,7 +40,7 @@ y = r sin(theta)
 - theta = satellite's angle around Earth
 - x and y = satellite's position
 
-Fictional satellites are named "SKZ" and "jiniret".
+Fictional satellites are named "SKZ" and "jiniret" for my first sim.
 
 Image is of my first visualization, 2D Earth, using NumPy and MatPlotLib
 
