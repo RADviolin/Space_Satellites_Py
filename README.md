@@ -1,6 +1,3 @@
-ani.save("images/orbit_animation.gif", writer="pillow", fps=20)
-
-
 
 
 # Space_Satellites_Py
@@ -56,7 +53,8 @@ Image is of my first visualization, 2D Earth, using NumPy and MatPlotLib
 ## Limitations and next steps: 
 2D, circular orbits, fictional satellites, no perturbations
 
-
+Here is a screenshot of satellite MMS4 tracking using Skyfield.
+<img width="1850" height="961" alt="image" src="https://github.com/user-attachments/assets/53682919-6ad3-4556-8273-be627cf78ae9" />
 
 
 
